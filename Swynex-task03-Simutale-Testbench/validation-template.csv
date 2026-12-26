@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,0 on T01; 1 on T08 (0 1 1 1),0 on T01; 1 on T08,PASS,"task3_console.png, task3_waveform.png (synthetic practice-data (3).csv)"
+T02,Missing or empty input,x / flagged (no silent 0 fill),x propagated (0 1 x 1 -> x),PASS,"SYN_MISSING (X_PROPAGATED) in task3_console.png and X trace in task3_waveform.png"
+T03,Constraint violation,0 on T12 (1 0 1 1) per CSV,0 observed on T12 (MATCH),PASS,"T12 row in task3_console.png and README.md"
